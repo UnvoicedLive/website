@@ -1,0 +1,46 @@
+*{
+    margin: 0, 0, 0, 0;
+    padding: 0, 0, 0, 0;
+}
+
+
+body{
+    background-color:rgb(117, 36, 36);
+}
+
+#contentHolder *{
+    width: 50%; /* Or max-width: 600px; */
+    margin: 0 auto;
+    text-align: center;
+    font-size: 2vw;
+}
+
+input{
+    max-width: 600px;
+}
+
+#search{
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+#welcome{
+    width: 50%; /* Or max-width: 600px; */
+    margin: 0 auto;
+    text-align: center;
+    font-size: 4vw;
+}
+
+
+#floating-btn {
+  position: fixed;   /* Locks it to the browser window */
+  bottom: 20px;      /* Distance from the bottom edge */
+  right: 20px;       /* Distance from the right edge */
+  z-index: 1000;     /* Ensures it floats on top of other content */
+}
+
+#floating-btn img {
+  width: 3vw;       /* Set your desired width */
+  height: 3vw;      /* Set your desired height */
+  display: block;    /* Removes extra whitespace below the image */
+}
